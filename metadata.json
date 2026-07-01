@@ -1,0 +1,6 @@
+{
+  "name": "4X4 Import - Catálogo de Pedidos B2B",
+  "description": "Catálogo de pedidos B2B moderno para importação de pneus Venom Power off-road, com painel administrativo e exportação de PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
